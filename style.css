@@ -142,3 +142,5 @@ main{padding-inline:16px}th,td{padding:10px}
 .home .social-links a{display:inline-flex;align-items:center;justify-content:flex-start;min-height:48px;padding:6px 0;border:0;border-radius:2px;background:transparent;color:#d8c49b;font-size:.875rem}
 .home .social-links a:hover{color:var(--gold2);background:transparent;text-decoration:underline}
 @media(max-width:700px){.home .faq{grid-template-columns:minmax(0,1fr)}}
+
+.home .general figcaption .general-title{margin:2px 0 6px;color:var(--gold2);font-size:.8125rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase}
