@@ -1,77 +1,306 @@
 <!doctype html>
-<html lang="ja">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>特定商取引法に基づく表記 | Warlot</title>
-<meta name="description" content="Warlot の特定商取引法に基づく表記。">
-<meta name="theme-color" content="#030b29">
-<link rel="canonical" href="https://warlotgame.com/ja/tokushoho/">
-<link rel="icon" href="/icon.webp">
-<link rel="stylesheet" href="/style.css">
-<style>
-/* Japan - 特定商取引法に基づく表記 (/ja/tokushoho/) — scoped, does not affect other pages */
-.legal-disclosure{font-size:15px;line-height:1.85}
-.legal-disclosure [lang="ja"],.legal-disclosure:lang(ja){font-family:"Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans CJK JP",system-ui,sans-serif}
-.legal-disclosure h1{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 12px}
-.legal-disclosure .legal-updated{color:var(--muted);font-size:13px;margin:0 0 24px}
-.legal-disclosure .legal-table-wrap{width:100%;margin:0 0 8px;border:1px solid rgba(199,157,61,.35);border-radius:8px;overflow:hidden}
-.legal-disclosure .legal-table{display:table;width:100%;max-width:100%;table-layout:fixed;margin:0;overflow:visible;border-collapse:collapse;background:transparent;font-size:15px;line-height:1.85}
-.legal-disclosure .legal-table th,.legal-disclosure .legal-table td{padding:16px;border:0;border-bottom:1px solid rgba(199,157,61,.22);text-align:left;vertical-align:top;overflow-wrap:anywhere}
-.legal-disclosure .legal-table th{width:34%;color:var(--gold2);background:#171b43;font-weight:600;border-right:1px solid rgba(199,157,61,.22)}
-.legal-disclosure .legal-table td{color:var(--text);background:#0b1434}
-.legal-disclosure .legal-table tr:last-child>*{border-bottom:0}
-.legal-disclosure .legal-table tbody tr:nth-child(even){background:transparent}
-.legal-disclosure .legal-language-section{margin-top:40px;padding-top:8px}
-@media (max-width:600px){
-.legal-disclosure .legal-table,.legal-disclosure .legal-table tbody,.legal-disclosure .legal-table tr,.legal-disclosure .legal-table th,.legal-disclosure .legal-table td{display:block;width:100%}
-.legal-disclosure .legal-table th{padding:10px 14px;border-right:0;border-bottom:0;font-size:14px}
-.legal-disclosure .legal-table td{padding:10px 14px 16px;border-bottom:0}
-.legal-disclosure .legal-table tr+tr{border-top:1px solid rgba(199,157,61,.35)}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#030B29">
+  <title>Warlot: Auction Strategy Game · Açık Artırma Strateji Oyunu</title>
+  <meta name="description" content="Warlot: win your army at auction, set a secret lineup and outsmart your rival in 3–5 minute auto battles. Free on Google Play. Ordunu açık artırmada kur.">
+  <link rel="canonical" href="https://warlotgame.com/">
+  <link rel="alternate" hreflang="en" href="https://warlotgame.com/">
+  <link rel="alternate" hreflang="tr" href="https://warlotgame.com/tr/">
+  <link rel="alternate" hreflang="x-default" href="https://warlotgame.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Warlot">
+  <meta property="og:url" content="https://warlotgame.com/">
+  <meta property="og:title" content="Warlot: Auction Strategy Game">
+  <meta property="og:description" content="Pass on a unit and your rival takes it. Win your army at auction, hide your lineup, read your rival. Free on Google Play.">
+  <meta property="og:image" content="https://warlotgame.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Warlot: a golden auctioneer’s gavel between two armies.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Warlot: Auction Strategy Game">
+  <meta name="twitter:description" content="Pass on a unit and your rival takes it. Free on Google Play.">
+  <meta name="twitter:image" content="https://warlotgame.com/og-image.jpg">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/webp" href="/icon.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "MobileApplication"
+  ],
+  "name": "Warlot",
+  "alternateName": "Warlot: Auction Strategy Game",
+  "url": "https://warlotgame.com/",
+  "description": "An auction strategy game: win your army at auction, set a secret lineup and pick your general, then watch the auto battle.",
+  "image": "https://warlotgame.com/og-image.jpg",
+  "applicationCategory": "GameApplication",
+  "genre": [
+    "Strategy",
+    "Auto battler"
+  ],
+  "operatingSystem": "Android",
+  "inLanguage": [
+    "en",
+    "tr",
+    "es",
+    "pt",
+    "fr",
+    "ko",
+    "ja",
+    "zh-Hant"
+  ],
+  "installUrl": "https://play.google.com/store/apps/details?id=com.warlot.game",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "sameAs": [
+    "https://www.youtube.com/@lunarmeridianstudio",
+    "https://www.instagram.com/lunarmeridian.studio/",
+    "https://www.facebook.com/profile.php?id=61596010985254",
+    "https://play.google.com/store/apps/details?id=com.warlot.game"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Lunar Meridian"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lunar Meridian"
+  }
 }
-</style>
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Warlot free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Warlot is free to download and play on Google Play. Optional in-app purchases are available, but match gold can’t be bought: both players start every match with the same gold."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I play offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Classic matches work without an internet connection. Crown Wars, Friendly Arena and other online modes need a connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I play with a friend?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Add a friend in Friendly Arena, invite them to a head-to-head match and ask for a rematch. Friendly matches don’t affect your ranked standing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long is a match?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A match takes about 3–5 minutes: auction, formation and general choice, then the auto battle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which languages does Warlot support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "English, Turkish, Spanish, Portuguese, French, Korean, Japanese and Traditional Chinese."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which platforms is Warlot on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Warlot is on Android, through Google Play."
+      }
+    }
+  ]
+}
+  </script>
 </head>
-<body>
-<main class="legal-disclosure">
-<nav aria-label="Site"><a href="/">Warlot</a><a href="#japanese">日本語</a><a href="#english" lang="en">English</a><a href="/terms/" lang="en">Terms</a><a href="/privacy/" lang="en">Privacy</a></nav>
-<section id="japanese" lang="ja">
-<h1 id="title-ja">特定商取引法に基づく表記</h1>
-<p class="legal-updated">最終更新日：2026年12月3日</p>
-<div class="legal-table-wrap"><table class="legal-table" aria-labelledby="title-ja"><tbody>
-<tr><th scope="row">販売業者</th><td>Gizem Nihal Boyraz（Lunar Meridian の名称で活動する個人開発者・トルコ）</td></tr>
-<tr><th scope="row">運営統括責任者</th><td>Gizem Nihal Boyraz</td></tr>
-<tr><th scope="row">所在地</th><td>請求があった場合には遅滞なく開示いたします。下記メールアドレスまでご連絡ください。</td></tr>
-<tr><th scope="row">電話番号</th><td>請求があった場合には遅滞なく開示いたします。下記メールアドレスまでご連絡ください。</td></tr>
-<tr><th scope="row">メールアドレス</th><td><a href="mailto:lunarmeridian.studio@gmail.com">lunarmeridian.studio@gmail.com</a></td></tr>
-<tr><th scope="row">販売価格</th><td>各商品の購入画面（Google Play / App Store）に表示される価格（消費税込み）</td></tr>
-<tr><th scope="row">商品代金以外の必要料金</th><td>インターネット接続料金・通信料金はお客様のご負担となります。</td></tr>
-<tr><th scope="row">支払方法</th><td>Google Play または App Store で利用できる支払方法</td></tr>
-<tr><th scope="row">支払時期</th><td>購入手続き時に、各ストアの規定に従ってお支払いいただきます。</td></tr>
-<tr><th scope="row">引渡時期</th><td>購入手続きの完了後、直ちにゲーム内のアカウントに付与されます。</td></tr>
-<tr><th scope="row">返品・キャンセル</th><td>デジタルコンテンツの性質上、購入後の返品・キャンセルはお受けできません。返金については Google Play または App Store の規約・手続きに従います。</td></tr>
-<tr><th scope="row">定期購入</th><td>ありません。「VIP · 30日間」は購入日から30日間有効で、自動更新されません。</td></tr>
-<tr><th scope="row">動作環境</th><td>各ストアの商品ページに記載の対応 OS・端末</td></tr>
-</tbody></table></div>
-</section>
-<section id="english" lang="en" class="legal-language-section">
-<h2 id="title-en">Legal notice under the Act on Specified Commercial Transactions (Japan)</h2>
-<p class="legal-updated">Last updated: 3 December 2026</p>
-<div class="legal-table-wrap"><table class="legal-table" aria-labelledby="title-en"><tbody>
-<tr><th scope="row">Seller</th><td>Gizem Nihal Boyraz, independent developer publishing as Lunar Meridian, Türkiye</td></tr>
-<tr><th scope="row">Responsible person</th><td>Gizem Nihal Boyraz</td></tr>
-<tr><th scope="row">Address</th><td>Disclosed without delay upon request. Please contact us by email.</td></tr>
-<tr><th scope="row">Telephone number</th><td>Disclosed without delay upon request. Please contact us by email.</td></tr>
-<tr><th scope="row">Email</th><td><a href="mailto:lunarmeridian.studio@gmail.com">lunarmeridian.studio@gmail.com</a></td></tr>
-<tr><th scope="row">Price</th><td>As shown on the purchase screen (Google Play / App Store), tax included</td></tr>
-<tr><th scope="row">Additional charges</th><td>Internet connection and data charges are paid by the customer.</td></tr>
-<tr><th scope="row">Payment methods</th><td>Payment methods available in Google Play or the App Store</td></tr>
-<tr><th scope="row">Payment timing</th><td>At the time of purchase, under the rules of each store</td></tr>
-<tr><th scope="row">Delivery</th><td>Added to your in-game account immediately after the purchase is completed</td></tr>
-<tr><th scope="row">Returns and cancellations</th><td>Due to the nature of digital content, purchases cannot be returned or cancelled. Refunds follow the terms and procedures of Google Play or the App Store.</td></tr>
-<tr><th scope="row">Recurring purchases</th><td>None. “VIP · 30 days” lasts 30 days from purchase and does not renew automatically.</td></tr>
-<tr><th scope="row">Requirements</th><td>Supported operating systems and devices as listed on each store page</td></tr>
-</tbody></table></div>
-</section>
-</main>
+<body class="home">
+  <a class="skip-link" href="#game-title">Skip to content</a>
+  <main class="home-shell">
+    <header class="masthead">
+      <a class="brand" href="/" aria-label="Warlot home">
+        <img src="/icon.webp" width="48" height="48" decoding="async" alt="Warlot app icon">
+        <span>Warlot</span>
+      </a>
+      <nav class="language-nav" aria-label="Language">
+        <a href="/tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a>
+        <span aria-hidden="true">/</span>
+        <a href="/" lang="en" hreflang="en" aria-current="page" aria-label="English">EN</a>
+      </nav>
+    </header>
+    <section class="hero" aria-labelledby="game-title">
+      <div class="hero-heading">
+        <h1 id="game-title" tabindex="-1">Pass, and it's theirs.</h1>
+        <p class="genre">Auction strategy game</p>
+      </div>
+      <div class="hero-art">
+        <img class="hero-image" src="/hero.webp" width="1024" height="500" fetchpriority="high" decoding="async" alt="Warlot: a golden auctioneer’s gavel above a floating pedestal, between two armies and a distant castle.">
+      </div>
+      <div class="hero-details">
+        <p class="lead">Build your army at auction. Choose your formation and general in secret, then watch your decisions play out in auto battle.</p>
+        <div class="registration">
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.warlot.game">
+            <img src="/img/google-play-preregister-en.png" width="270" height="80" decoding="async" alt="Pre-register on Google Play">
+          </a>
+          <p class="match-facts">Live 1v1 · 3–5 minute matches · Free</p>
+        </div>
+      </div>
+    </section>
+    <section class="content-section" aria-labelledby="gameplay-title">
+      <div class="section-heading">
+        <p class="eyebrow">From the first bid to the final clash</p>
+        <h2 id="gameplay-title">Your army starts with a decision.</h2>
+        <p>Both commanders start with the same match gold. What you take—and what you leave—shapes the battle.</p>
+      </div>
+      <ol class="gameplay">
+        <li>
+          <div class="step-copy">
+            <span class="step" aria-hidden="true">01 · Auction</span>
+            <h3>Who gets this unit?</h3>
+            <p>Each lot is a group of units. Bid or pass: the units you pass on go to your rival.</p>
+          </div>
+          <div class="screen">
+            <img src="/img/en/oynanis-1-acik-artirma.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="Warlot auction screen with a unit lot, both commanders’ gold and the bid and pass controls.">
+          </div>
+        </li>
+        <li>
+          <div class="step-copy">
+            <span class="step" aria-hidden="true">02 · Formation</span>
+            <h3>Set your order. Pick your general.</h3>
+            <p>Both armies are revealed. Your formation and general stay hidden until the battle begins.</p>
+          </div>
+          <div class="screen">
+            <img src="/img/en/oynanis-2-dizilim.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="Warlot formation screen showing the order of unit lots and the general selection.">
+          </div>
+        </li>
+        <li>
+          <div class="step-copy">
+            <span class="step" aria-hidden="true">03 · Auto battle</span>
+            <h3>Watch your decisions unfold.</h3>
+            <p>Your units enter battle in order. See how your formation and general’s abilities shape each duel.</p>
+          </div>
+          <div class="screen">
+            <img src="/img/en/oynanis-3-savas.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="Warlot auto battle screen with opposing unit lots and a general’s ability in action.">
+          </div>
+        </li>
+      </ol>
+      <p class="mode-note"><strong>Crown Wars</strong> Take your strategy into ranked matches and climb the leagues.</p>
+      <p class="mode-note"><strong>Friendly Arena</strong> Invite a friend, play head-to-head and ask for a rematch. It doesn’t affect your ranked standing.</p>
+      <p class="mode-note"><strong>Classic</strong> No connection? Classic matches play offline too.</p>
+    </section>
+    <section class="content-section generals-section" aria-labelledby="generals-title">
+      <div class="section-heading">
+        <p class="eyebrow">The choice behind your formation</p>
+        <h2 id="generals-title">Same army. A different plan.</h2>
+        <p>Choose a general to suit your units and their order. The moment an ability takes effect can change the course of battle.</p>
+      </div>
+      <div class="generals">
+        <figure class="general">
+          <div class="portrait">
+            <img src="/img/general-brina.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="Brina, the Ironshield">
+          </div>
+          <figcaption><h3>Brina</h3><p class="general-title">The Ironshield</p><p>Hold the line.</p></figcaption>
+        </figure>
+        <figure class="general">
+          <div class="portrait">
+            <img src="/img/general-lunvar.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="Lunvar, the Eclipse Warden">
+          </div>
+          <figcaption><h3>Lunvar</h3><p class="general-title">The Eclipse Warden</p><p>Time the eclipse.</p></figcaption>
+        </figure>
+        <figure class="general">
+          <div class="portrait">
+            <img src="/img/general-drakmor.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="Drakmor, the Black Wyrm">
+          </div>
+          <figcaption><h3>Drakmor</h3><p class="general-title">The Black Wyrm</p><p>Wear down your rival.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="pioneer-section" aria-labelledby="pioneer-title">
+      <div class="pioneer-art">
+        <img src="/img/oncu-cerceve.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="Vanguard profile frame">
+      </div>
+      <div class="pioneer-copy">
+        <p class="eyebrow">Vanguard profile frame</p>
+        <h2 id="pioneer-title">Be among the first commanders.</h2>
+        <p>Pre-register for Warlot and receive the Vanguard profile frame.</p>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.warlot.game">
+            <img src="/img/google-play-preregister-en.png" width="270" height="80" loading="lazy" decoding="async" alt="Pre-register on Google Play">
+          </a>
+        <p class="reward-condition">The reward is granted the first time you sign in with the Google account you pre-registered with.</p>
+      </div>
+    </section>
+    <section class="content-section faq-section" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Before your first bid</h2>
+      </div>
+      <dl class="faq">
+        <div class="faq-item">
+          <dt>Is Warlot free?</dt>
+          <dd>Yes. Warlot is free to download and play on Google Play. Optional in-app purchases are available, but match gold can’t be bought: both players start every match with the same gold.</dd>
+        </div>
+        <div class="faq-item">
+          <dt>Can I play offline?</dt>
+          <dd>Yes. Classic matches work without an internet connection. Crown Wars, Friendly Arena and other online modes need a connection.</dd>
+        </div>
+        <div class="faq-item">
+          <dt>Can I play with a friend?</dt>
+          <dd>Yes. Add a friend in Friendly Arena, invite them to a head-to-head match and ask for a rematch. Friendly matches don’t affect your ranked standing.</dd>
+        </div>
+        <div class="faq-item">
+          <dt>How long is a match?</dt>
+          <dd>A match takes about 3–5 minutes: auction, formation and general choice, then the auto battle.</dd>
+        </div>
+        <div class="faq-item">
+          <dt>Which languages does Warlot support?</dt>
+          <dd>English, Turkish, Spanish, Portuguese, French, Korean, Japanese and Traditional Chinese.</dd>
+        </div>
+        <div class="faq-item">
+          <dt>Which platforms is Warlot on?</dt>
+          <dd>Warlot is on Android, through Google Play.</dd>
+        </div>
+      </dl>
+    </section>
+    <footer class="site-footer">
+      <div class="developer">
+        <p><span class="detail-label">Developer</span><strong>Lunar Meridian</strong></p>
+        <p><span class="detail-label">Contact</span><a href="mailto:lunarmeridian.studio@gmail.com">lunarmeridian.studio@gmail.com</a></p>
+      </div>
+      <nav class="legal-links" aria-label="Legal information">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/delete-account/">Delete account</a>
+        <a href="/terms/">Terms of Use</a>
+      </nav>
+      <nav class="social-links" aria-label="Social media">
+        <span class="detail-label">Follow Warlot</span>
+        <a href="https://www.youtube.com/@lunarmeridianstudio" rel="me noopener">YouTube</a>
+        <a href="https://www.instagram.com/lunarmeridian.studio/" rel="me noopener">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61596010985254" rel="me noopener">Facebook</a>
+      </nav>
+      <p class="trademark">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+      <p class="copyright">© 2026 Lunar Meridian</p>
+    </footer>
+  </main>
 </body>
 </html>
