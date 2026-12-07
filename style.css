@@ -145,6 +145,10 @@ main{padding-inline:16px}th,td{padding:10px}
 
 .home .general figcaption .general-title{margin:2px 0 6px;color:var(--gold2);font-size:.8125rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase}
 
+.home .store-badges{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.home .store-badges .store-badge{padding:8px 4px;min-height:0}
+.home .store-badges .store-badge img{height:48px}
+
 /* Japan - 特定商取引法に基づく表記 (/ja/tokushoho/) — scoped, does not affect other pages */
 .legal-disclosure{font-size:15px;line-height:1.85}
 .legal-disclosure [lang="ja"],.legal-disclosure:lang(ja){font-family:"Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans CJK JP",system-ui,sans-serif}
